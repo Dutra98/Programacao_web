@@ -1,0 +1,13 @@
+1) Descreva as motivações para o desenvolvimento de aplicações baseadas em internet?
+
+As principais razões são garantir que o sistema esteja sempre disponível e seja portátil (acesse de qualquer lugar), além de facilitar a segurança, a configuração centralizada, a integração entre diferentes sistemas e a escalabilidade (capacidade de crescer).
+
+2) Quais as funções de um servidor de aplicação?
+
+Ele serve para armazenar as páginas e arquivos do site, cuidar da segurança dos dados, gerenciar as conexões de vários usuários ao mesmo tempo e organizar as configurações necessárias para os sites funcionarem.
+
+3)Quais as diferenças de um página dinâmica e uma página estática
+
+A página estática serve apenas para exibir conteúdo fixo (como textos e imagens) e oferece pouca interação. Já a página dinâmica utiliza linguagens de programação para acessar bancos de dados, permitindo que o conteúdo mude e o usuário interaja muito mais.
+
+
